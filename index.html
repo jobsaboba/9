@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#07060d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="9">
+<meta name="description" content="Every horse racing today in the UK and Ireland that ran within the last nine days.">
+<title>9 — recent runners</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brandwrap">
+    <img class="logo" src="icons/icon-192.png" alt="9">
+    <div class="brand"><span class="bignum">9</span><span class="btxt">recent runners<small>UK &amp; Ireland · ran 1–9 days ago</small></span></div>
+  </div>
+  <div class="topbtns">
+    <span class="dchip" id="dchip">—</span>
+    <button class="iconbtn" id="installBtn" style="display:none" title="Install app">Install</button>
+    <button class="iconbtn" id="reload" title="Refresh">⟳</button>
+  </div>
+</header>
+
+<div class="banner" id="installBanner">
+  <b>Add to Home Screen</b> to install:<br>
+  iPhone — Share&nbsp;⬆️ → “Add to Home Screen”<br>
+  Android Chrome — ⋮ menu → “Add to Home screen”
+</div>
+
+<div class="banner blue" id="offline">You're offline — showing the last downloaded card.</div>
+
+<div class="days" id="days"></div>
+<div class="summary" id="summary"></div>
+
+<div class="toolbar">
+  <div class="dayfilter" id="dayfilter"></div>
+  <select id="course" aria-label="Filter by course"><option value="">All courses</option></select>
+</div>
+<input id="search" type="search" autocomplete="off" placeholder="Horse, trainer or jockey…" aria-label="Search runners">
+
+<div id="races"><div class="none">loading…</div></div>
+
+<footer>
+  <b>9</b> · every runner on today's UK &amp; Ireland cards whose last run was 1–9 days ago.<br>
+  last-run detail from <b>Sporting Life</b> racecards · updates through the afternoon<br>
+  doubtful runners are included and marked · non-runners are excluded<br>
+  <span id="stamp"></span>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "9 — Recent Runners",
+  "short_name": "9",
+  "description": "Every horse racing today in the UK and Ireland that ran within the last nine days.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07060d",
+  "theme_color": "#07060d",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
