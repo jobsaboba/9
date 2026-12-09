@@ -1,0 +1,240 @@
+{
+ "app": "9",
+ "date": "2026-12-06",
+ "generated": "2026-12-09T09:13:55+00:00",
+ "source": "Sporting Life racecards via ult_store",
+ "rule": {
+  "min_days": 1,
+  "max_days": 9,
+  "scope": "UK & Ireland"
+ },
+ "counts": {
+  "horses": 5,
+  "races": 5,
+  "meetings": 3,
+  "doubtful": 0,
+  "by_day": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 0,
+   "5": 2,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 2
+  }
+ },
+ "races": [
+  {
+   "time": "12:05",
+   "meeting": "Kelso",
+   "country": "SCO",
+   "name": "Alan Clarkson Big Birthday Celebration 'National Hunt' Maiden Hurdle (GBB Race)",
+   "distance": "2m 51y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good to soft-good in places (prec inspection 8am)",
+   "runners_total": 14,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Jubilate",
+     "trainer": "R Menzies",
+     "jockey": "Jamie Hamilton",
+     "odds": "50/1",
+     "cloth": 14,
+     "form": "5",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-11-27",
+      "days": 9,
+      "meeting": "Doncaster",
+      "time": "12:30",
+      "distance": "2m 128y",
+      "race": "Steve Martin Memorial EBF Junior 'National Hunt' Hurdle (GBB Race)",
+      "class": "4",
+      "going": "Good",
+      "odds": "14/1",
+      "pos": 5,
+      "runners": 6,
+      "result": "5th",
+      "comment": "Novicey jumping, held up in rear, ridden and weakened before 2 out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:15",
+   "meeting": "Huntingdon",
+   "country": "ENG",
+   "name": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+   "distance": "2m 4f 145y",
+   "class": "4",
+   "age": "3YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Nobody Told Me",
+     "trainer": "D Skelton",
+     "jockey": "Harry Atkins",
+     "odds": "8/13",
+     "cloth": 6,
+     "form": "543-111",
+     "days": 3,
+     "runs_window": 2,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-03",
+      "days": 3,
+      "meeting": "Leicester",
+      "time": "15:08",
+      "distance": "1m 7f 113y",
+      "race": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle",
+      "class": "5",
+      "going": "Soft (G/S places (Straight) Good, G/F places (R))",
+      "odds": "2/5",
+      "pos": 1,
+      "runners": 4,
+      "result": "1st",
+      "comment": "Held up in third, closed from 4 out, led before 2 out, clear last, easily"
+     }
+    }
+   ]
+  },
+  {
+   "time": "12:55",
+   "meeting": "Cork",
+   "country": "IRE",
+   "name": "BAR 1 Betting Maiden Hurdle (Div 2)",
+   "distance": "2m 1f 75y",
+   "class": "",
+   "age": "4YO plus",
+   "going": "Yielding to soft-yielding in places",
+   "runners_total": 23,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "The Poitin Maker",
+     "trainer": "D Duggan",
+     "jockey": "Niall Moore",
+     "odds": "100/1",
+     "cloth": 9,
+     "form": "UPP/0",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 5,
+      "meeting": "Clonmel",
+      "time": "13:20",
+      "distance": "2m 3f 60y",
+      "race": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+      "class": "",
+      "going": "Yielding to Soft",
+      "odds": "200/1",
+      "pos": 10,
+      "runners": 18,
+      "result": "10th",
+      "comment": "Mid-division, pushed along towards rear halfway, weakened and completely tailed off"
+     }
+    }
+   ]
+  },
+  {
+   "time": "13:18",
+   "meeting": "Huntingdon",
+   "country": "ENG",
+   "name": "Sky Bet Acca Freeze Novices' Hurdle (GBB Race)",
+   "distance": "1m 7f 171y",
+   "class": "4",
+   "age": "4YO plus",
+   "going": "Good-good to soft in places",
+   "runners_total": 15,
+   "settled": true,
+   "runners": [
+    {
+     "horse": "Burk Flight",
+     "trainer": "O Murphy",
+     "jockey": "R T Dunne",
+     "odds": "125/1",
+     "cloth": 3,
+     "form": "576",
+     "days": 9,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "PU",
+     "last_run": {
+      "date": "2026-11-27",
+      "days": 9,
+      "meeting": "Newbury",
+      "time": "11:40",
+      "distance": "2m 69y",
+      "race": "Coral 'Black Friday Price Boosts' 'National Hunt' Maiden Hurdle (GBB Race) (Div 1)",
+      "class": "3",
+      "going": "Good to Soft (Good in places)",
+      "odds": "125/1",
+      "pos": 6,
+      "runners": 12,
+      "result": "6th",
+      "comment": "Held up in mid-division, some headway after 3 out, no impression, well held 2 out"
+     }
+    }
+   ]
+  },
+  {
+   "time": "14:30",
+   "meeting": "Cork",
+   "country": "IRE",
+   "name": "BAR 1 Betting Hilly Way Chase (Grade 2)",
+   "distance": "2m 200y",
+   "class": "1",
+   "age": "5YO plus",
+   "going": "Yielding to soft-yielding in places",
+   "runners_total": 6,
+   "settled": false,
+   "runners": [
+    {
+     "horse": "Aleish Lass",
+     "trainer": "M Winters",
+     "jockey": "Mike O'Connor",
+     "odds": "200/1",
+     "cloth": 6,
+     "form": "05P-020",
+     "days": 5,
+     "runs_window": 1,
+     "status": "RUNNER",
+     "pos": 0,
+     "result": "",
+     "last_run": {
+      "date": "2026-12-01",
+      "days": 5,
+      "meeting": "Clonmel",
+      "time": "13:50",
+      "distance": "2m 3f 60y",
+      "race": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 1)",
+      "class": "",
+      "going": "Yielding to Soft",
+      "odds": "5/1",
+      "pos": 10,
+      "runners": 15,
+      "result": "10th",
+      "comment": "Mid-division, ridden and no impression entering straight, no extra before 2 out"
+     }
+    }
+   ]
+  }
+ ]
+}
